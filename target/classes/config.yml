@@ -1,0 +1,16 @@
+# SimpleAntiAlt - Configurazione
+# Massimo numero di account consentiti simultaneamente per lo stesso IP
+max-accounts-per-ip: 2
+
+# Lista di IP che possono ignorare il limite
+whitelisted-ips:
+  - "127.0.0.1"
+  - "0.0.0.0"
+
+# Messaggi personalizzati
+messages:
+  kick-message: "&c&lATTENZIONE!&r\n\n&7Hai raggiunto il limite massimo di account\n&7collegati per il tuo indirizzo IP."
+
+# Impostazioni di Logging
+logging:
+  enabled: true

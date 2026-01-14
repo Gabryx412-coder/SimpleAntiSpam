@@ -1,0 +1,5 @@
+com\simpleantialt\utils\FileLogger.class
+com\simpleantialt\listeners\LoginListener.class
+com\simpleantialt\managers\ConfigManager.class
+com\simpleantialt\SimpleAntiAlt.class
+com\simpleantialt\managers\IPManager.class

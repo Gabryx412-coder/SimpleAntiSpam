@@ -1,0 +1,10 @@
+name: SimpleAntiAlt
+version: 1.0
+main: com.simpleantialt.SimpleAntiAlt
+api-version: 1.13 # Garantisce compatibilità con versioni moderne pur funzionando sulle vecchie
+author: Gabryx412-Coder
+description: Previene l'uso di account alternativi basandosi sull'IP.
+permissions:
+  simpleantialt.bypass:
+    description: Permette di entrare ignorando il limite IP.
+    default: op
